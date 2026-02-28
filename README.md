@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Yassine Nghima 👋
 
-<!--
-**Yascinei/Yascinei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Front-End Web Developer  
+🚀 I build modern, responsive, high-quality websites  
+🎯 Focused on clean UI, smooth UX & performance  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Featured Projects
+
+☕ Café Website  
+https://yassine-cafe.netlify.app/
+
+🏋️ Gym Website  
+https://gym-x-hero.netlify.app/
+
+🍽 Restaurant Website  
+https://yassine-restaurant.netlify.app/
+
+---
+
+## 🛠 Tech Stack
+- HTML5
+- CSS3 (Flexbox & Grid)
+- JavaScript
+- Git & GitHub
+
+---
+
+## 📈 Currently Improving
+- Advanced JavaScript
+- UI/UX Design
+- Freelancing & Client Projects
+
+---
+
+📫 Connect with me:  
+Instagram: https://www.instagram.com/yassine.the.dev?igsh=MTFzY203bjVjYndqbw==
